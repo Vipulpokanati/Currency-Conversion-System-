@@ -1,0 +1,5 @@
+package com.vipul.currency.feignclient;
+
+public class FeignClientCode {
+
+}

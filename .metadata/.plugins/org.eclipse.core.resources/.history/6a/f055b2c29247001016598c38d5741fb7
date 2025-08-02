@@ -1,0 +1,5 @@
+package com.vipul.exchange.model;
+
+public class ExchangeEntity {
+
+}

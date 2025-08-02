@@ -1,0 +1,26 @@
+package com.vipul.exchange.model;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+@Data
+@Entity
+@AllArgsConstructor
+@NoArgsConstructor
+@Table(name="currency_exchange")
+public class ExchangeEntity {
+
+	@Id
+	
+	private Long id;
+	@Column(name = "from_currency")
+	private String fromCurrency;
+	@Column(name = "to_currency")
+	private String toCurrency;	
+	@Column(name = "conversion_rate")
+	private double conversionRate;
+}

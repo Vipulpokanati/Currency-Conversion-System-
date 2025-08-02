@@ -1,0 +1,15 @@
+package com.vipul.currency.model;
+
+import jakarta.persistence.Entity;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class CurrencyDetails {
+	 private String fromCurrency;
+	    private String toCurrency;
+	    private double exchangeRate;
+}

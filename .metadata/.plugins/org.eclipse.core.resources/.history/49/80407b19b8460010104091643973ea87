@@ -1,0 +1,5 @@
+package com.vipul.mailsender.service;
+
+public class EmailService {
+
+}

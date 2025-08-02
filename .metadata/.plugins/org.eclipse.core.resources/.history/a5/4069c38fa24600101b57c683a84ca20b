@@ -1,0 +1,5 @@
+package com.vipul.exchange.repository;
+
+public interface ExchangeRepository {
+
+}

@@ -1,0 +1,21 @@
+package com.vipul.exchange.controller;
+
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/exchange")
+public class ExchangeController {
+
+    @Autowired
+    private CurrencyExchangeService exchangeService;
+
+    @GetMapping
+    public ResponseEntity<CurrencyExchange> getExchangeRate(
+            @RequestParam String from,
+            @RequestParam String to) {
+        return exchangeService.findByFromAndTo(from, to)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+}

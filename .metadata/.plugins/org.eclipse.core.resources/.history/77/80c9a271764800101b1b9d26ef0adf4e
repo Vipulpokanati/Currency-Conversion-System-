@@ -1,0 +1,11 @@
+package com.vipul.exchange.repository;
+
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.vipul.exchange.model.ExchangeEntity;
+
+public interface ExchangeRepository extends JpaRepository<ExchangeEntity, Long> {
+    Optional<ExchangeEntity> findByFromCurrencyAndToCurrency(String fromCurrency, String toCurrency);
+}

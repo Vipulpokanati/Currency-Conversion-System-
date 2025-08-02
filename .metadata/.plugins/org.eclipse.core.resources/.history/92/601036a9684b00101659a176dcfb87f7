@@ -1,0 +1,9 @@
+spring.application.name=ConfigServer
+server.port=8888
+
+spring.cloud.config.server.git.uri=https://github.com/lokeshdev14/configRepo
+management.endpoints.web.exposure.include=*
+spring.jpa.hibernate.ddl-auto=none
+spring.sql.init.mode=always
+
+spring.jpa.show-sql=true

@@ -1,0 +1,11 @@
+package com.vipul.currency.repository;
+
+import com.vipul.currency.model.CurrencyDetails;
+
+public interface CurrencyRepository {
+
+	
+
+	CurrencyDetails save(CurrencyDetails currencyDetails);
+
+}

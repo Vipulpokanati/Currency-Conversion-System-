@@ -1,0 +1,17 @@
+spring.application.name=ApiGateway
+
+# route for ExchangeService
+spring.cloud.gateway.server.webflux.routes[0].id=ExchangeService
+spring.cloud.gateway.server.webflux.routes[0].uri=http://localhost:8085
+spring.cloud.gateway.server.webflux.routes[0].predicates[0]=Path=/api/v1/from/{fromCurrency}/to/{toCurrency}
+
+# route for CurrencyService
+spring.cloud.gateway.server.webflux.routes[1].id=CurrencyService
+spring.cloud.gateway.server.webflux.routes[1].uri=http://localhost:8084
+spring.cloud.gateway.server.webflux.routes[1].predicates[0]=Path=/api/v1/currency
+
+# Port for Gateway app
+server.port=7777
+spring.config.import=optional:configserver:http://localhost:8888
+spring.profiles.active=dev
+

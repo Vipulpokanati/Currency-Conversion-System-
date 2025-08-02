@@ -1,0 +1,18 @@
+package com.vipul.currency.service;
+
+import org.springframework.stereotype.Service;
+
+import com.vipul.currency.model.CurrencyDetails;
+import com.vipul.currency.model.CurrencyRequest;
+
+@Service
+public class CurrencyService {
+	  public CurrencyDetails getCurrencyDetails(CurrencyRequest request) {
+	        // This is just a placeholder/mockup logic
+	        CurrencyDetails details = new CurrencyDetails();
+	        details.setFromCurrency(request.getFromCurrency());
+	        details.setToCurrency(request.getToCurrency());
+	        details.setExchangeRate(83.12); // Example fixed rate
+	        return details;
+	    }
+}

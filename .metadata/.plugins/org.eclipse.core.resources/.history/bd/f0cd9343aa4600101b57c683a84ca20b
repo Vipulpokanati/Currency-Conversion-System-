@@ -1,0 +1,5 @@
+package com.vipul.currency.service;
+
+public class CurrencyService {
+
+}

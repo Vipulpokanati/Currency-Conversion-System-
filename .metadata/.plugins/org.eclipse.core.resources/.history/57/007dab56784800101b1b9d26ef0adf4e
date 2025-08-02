@@ -1,0 +1,24 @@
+package com.vipul.currency.controller;
+
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import com.vipul.currency.model.CurrencyDetails;
+import com.vipul.currency.model.CurrencyRequest;
+import com.vipul.currency.service.CurrencyService;
+
+@RestController
+@RequestMapping("/currency")
+public class CurrencyController {
+
+    @Autowired
+    private CurrencyService currencyService;
+
+    @PostMapping
+    public ResponseEntity<CurrencyDetails> getCurrencyDetails(@RequestBody CurrencyRequest request) {
+        CurrencyDetails details = currencyService.getCurrencyDetails(request);
+        return ResponseEntity.ok(details);
+    }
+}

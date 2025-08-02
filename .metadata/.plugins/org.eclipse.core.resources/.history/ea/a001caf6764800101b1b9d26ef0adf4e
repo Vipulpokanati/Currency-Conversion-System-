@@ -1,0 +1,10 @@
+package com.vipul.currency.model;
+
+import lombok.Data;
+
+@Data
+public class CurrencyDetails {
+	 private String fromCurrency;
+	    private String toCurrency;
+	    private double exchangeRate;
+}

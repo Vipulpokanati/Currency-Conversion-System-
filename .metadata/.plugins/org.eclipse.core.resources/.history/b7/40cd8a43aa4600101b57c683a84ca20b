@@ -1,0 +1,5 @@
+package com.vipul.exchange.config;
+
+public class ExhangeConfiguration {
+
+}

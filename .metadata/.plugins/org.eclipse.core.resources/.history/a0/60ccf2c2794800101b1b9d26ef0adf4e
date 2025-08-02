@@ -1,0 +1,5 @@
+package com.vipul.currency.repository;
+
+public interface CurrencyRepository {
+
+}

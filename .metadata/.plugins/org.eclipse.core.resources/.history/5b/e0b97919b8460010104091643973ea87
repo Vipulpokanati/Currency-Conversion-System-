@@ -1,0 +1,5 @@
+package com.vipul.mailsender.controller;
+
+public class EmailController {
+
+}
